@@ -1,0 +1,6 @@
+{
+  "name": "QuickBite",
+  "description": "Food delivery app with real-time live order tracking and secure payment processing",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
